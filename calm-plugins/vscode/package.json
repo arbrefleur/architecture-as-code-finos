@@ -134,7 +134,7 @@
   },
   "devDependencies": {
     "@finos/calm-schema": "*",
-    "vite": "^8.0.0",
+    "vite": "^8.4.6",
     "@vitejs/plugin-react": "^5.0.0",
     "@tailwindcss/vite": "^4.1.0",
     "tailwindcss": "^4.1.0",
