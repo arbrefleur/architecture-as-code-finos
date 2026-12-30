@@ -126,7 +126,7 @@
         },
         "cookie": "^1.1.1",
         "follow-redirects": "^1.16.1",
-        "hono": "^4.13.13",
+        "hono": "^4.13.28",
         "serialize-javascript": "^7.1.2",
         "undici": "^7.25.0",
         "uuid": "^11.1.1",
